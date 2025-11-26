@@ -1,0 +1,9 @@
+{
+  "version": "v1",
+  "packages": {
+    "yacl-math": {
+      "signature": "bb7648caa74a651657192ddee7e9828f",
+      "file": true
+    }
+  }
+}
